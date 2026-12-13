@@ -15,6 +15,7 @@
             <p class="lead fw-bold mb-4 text-muted">
                 Student / Software Development / Information Technology
             </p>
+            <p class="text-muted"><a class="text-reset" href="#contact" onClick="highlightContactDetails()">Contact?</a></p>
         </div>
             <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
             <a class="btn btn-light btn-lg px-4 gap-3" href="#about" role="button">
@@ -128,37 +129,40 @@
         <div class="px-4 py-5 my-5 text-center" id="projects">
             
             <div class="container">
-                <div class="row">
+                <div class="row mx-auto m-5">
                     <h1 class="fw-bold fs-2 p-3 m-3 text-center">My Projects</h1>
                 </div>
-                <div class="row">
-                    <div class="col-4">
-                        <div class="card"  style="width: 18rem;">
+                <div class="row mx-auto">
+                    <div class="col-4 p-2">
+                        <div class="card">
+                            <img src="./assets/1280px-Left_side_of_Flying_Pigeon.jpg" class="card-img-top" alt="bicycle">
                         <div class="card-body">
                             <h2 class="card-title">2nd Year Project</h2>
                             <h4 class="card-subtitle mb-2 text-muted">Bicycle Rental Website</h4>
                             <p class="card-text lead fs-4">Django app that allows users to rent bicycles.</p>
-                            <a href="https://github.com/AshlingAhern/2ndYearProject" class="btn btn-primary">Github</a>
+                            <a href="https://github.com/AshlingAhern/2ndYearProject" onclick="confirmExternalLink()" class="btn btn-primary">Github</a>
                         </div>
                         </div>
                     </div>
-                        <div class="col-4">
-                        <div class="card"  style="width: 18rem;">
+                        <div class="col-4 p-2">
+                        <div class="card">
+                            <img src="./assets/peggy_marco-feedback-1889007.jpg" class="card-img-top" alt="stick figure holding suggestion box">
                         <div class="card-body">
-                            <h2 class="card-title">Work Experience Project</h2>
+                            <h2 class="card-title">Internship Project</h2>
                             <h4 class="card-subtitle mb-2 text-muted">Suggestion Website</h4>
                             <p class="card-text lead fs-4">Spring Boot and React website that allows suggestions to be submitted and evaluated.</p>
                             <a href="#" class="btn btn-primary disabled">Github</a>
                         </div>
                     </div>
                         </div>
-                        <div class="col-4">
-                        <div class="card"  style="width: 18rem;">
+                        <div class="col-4 p-2">
+                        <div class="card">
+                            <img src="./assets/Markdown-mark.svg" class="card-img-top" alt="markdown logo">
                         <div class="card-body">
                             <h2 class="card-title">Final Year Project</h2>
                             <h4 class="card-subtitle mb-2 text-muted">Markdown Note and Flashcard App</h4>
                             <p class="card-text lead fs-4">App for markdown note taking and automatic flashcard creation.</p>
-                            <a href="" class="btn btn-primary">Github</a>
+                            <a href="" onclick="confirmExternalLink()" class="btn btn-primary">Github</a>
                         </div>
                     </div>
                         </div>
@@ -166,7 +170,7 @@
             </div>
                 </div>
 
-    <div class="px-4 py-5 my-5 text-center" id="timeline">
+    <div class="px-4 py-5 text-center" id="timeline">
         <h1 class="fw-bold fs-2 p-3 m-3 text-center">Work Experience</h1>
         <div class="container mx-auto">
             <div class="row">
@@ -214,7 +218,7 @@
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body">
-                            <ul>
+                            <ul class="text-start">
                                 <li>Assisted in ID card distribution and troubleshooting issues for over 300 new students.</li>
                                 <li>Acted as a first point of contact for questions.</li>
                                 <li>Had to show initiative and adaptability in a fast-paced environment.</li>
@@ -240,7 +244,7 @@
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body">
-                            <p>Graduating in 2027</p>
+                            <p class="text-start">Graduating in 2027</p>
                         </div>
                         </div>
                     </div>
@@ -254,16 +258,64 @@
 
     </div>
 
-    <div class="px-4 py-5 my-5 text-center" id="hobbies">
-        <h1 class="fw-bold fs-2 p-3 m-3 text-center">Hobbies</h1>
+    <div class="px-4 py-5 text-center" id="hobbies">
+        <h1 class="fw-bold fs-2 p-3 text-center">Hobbies</h1>
+        <div class="container">
+            <div class="row p-5">
+                <div class="col-sm-3">
+                    <h3 class="p-3">Artwork</h3>
+                </div>
+                <div class="col-sm-7">
+            <div id="artCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#artCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#artCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#artCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner rounded">
+                <div class="carousel-item active">
+                <img src="./assets/longtailedtitsmall.png" class="d-block w-100" alt="long tailed tit painting">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Long-tailed tit</h5>
+                    <p>Watercolour and coloured pencil on paper</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                <img src="./assets/puffin.png" class="d-block w-100" alt="puffin painting">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Puffin</h5>
+                    <p>Oil on panel</p>
+                </div>
+                </div>
+                <div class="carousel-item">
+                <img src="./assets/heronpaintingsmall.png" class="d-block w-100" alt="grey heron painting">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Grey Heron</h5>
+                    <p>Oil on paper.</p>
+                </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#artCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#artCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+            </div>
+                    
+                </div>
 
+            </div>
+        </div>
     </div>
 
     <div class="px-4 py-5 my-5 text-center" id="contact">
         <h1 class="fw-bold fs-2 p-3 m-3 text-center">Contact Me</h1>
         <div class="container m-5">
             <div class="row">
-            <div class="col-3">
+            <div class="col-3 rounded" id="contactDetails">
                 <h3>Contact Details</h3>
                 <p><strong>Email Address:</strong> X123450@tudublin.ie</p>
                 <p><strong>Phone:</strong> 0123456789</p>
@@ -292,5 +344,6 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="./javascript/script.js"></script>
   </body>
 </html>
