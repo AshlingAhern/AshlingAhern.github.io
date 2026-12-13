@@ -18,7 +18,7 @@ function validateContactForm(){
     let message = document.forms["contactForm"]["messageText"].value;
     let contactAlert = document.getElementById("formAlert");
     contactAlert.classList.remove("d-none");
-    contactAlert.classList.remove("alert-primary", "alert-danger", "alert-success");
+    contactAlert.classList.remove("alert-info", "alert-danger", "alert-success");
 
     if (email === ""){
         contactAlert.classList.add("alert-danger");
