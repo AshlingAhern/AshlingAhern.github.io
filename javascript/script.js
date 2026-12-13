@@ -12,4 +12,33 @@ function highlightContactDetails(){
     setTimeout(function () { document.getElementById("contactDetails").style.backgroundColor = originalColour }, 2000);
 }
 
-// Handle form submission, creating success or error message to display depending on outcome
+// Handle form submission
+function validateContactForm(){
+    let email = document.forms["contactForm"]["contactEmail"].value;
+    let message = document.forms["contactForm"]["messageText"].value;
+    let contactAlert = document.getElementById("formAlert");
+    contactAlert.classList.remove("d-none");
+    contactAlert.classList.remove("alert-primary", "alert-danger", "alert-success");
+
+    if (email === ""){
+        contactAlert.classList.add("alert-danger");
+        contactAlert.textContent = "Email Cannot Be Blank."
+        return false;
+    }
+    else if (message === ""){
+        contactAlert.classList.add("alert-danger");
+        contactAlert.textContent = "Message Cannot Be Blank."
+        return false;
+    }
+    else{
+        contactAlert.classList.add("alert-success");
+        contactAlert.textContent = "Form Submitted."
+        return false;
+    }
+}
+
+const form = document.getElementById('contactForm');
+
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+  });

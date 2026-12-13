@@ -162,7 +162,7 @@
                             <h2 class="card-title">Final Year Project</h2>
                             <h4 class="card-subtitle mb-2 text-muted">Markdown Note and Flashcard App</h4>
                             <p class="card-text lead fs-4">App for markdown note taking and automatic flashcard creation.</p>
-                            <a href="" onclick="confirmExternalLink()" class="btn btn-primary">Github</a>
+                            <a href="https://github.com/TUDUBLIN-Projects-2027/Ashling-Ahern" onclick="confirmExternalLink()" class="btn btn-primary">Github</a>
                         </div>
                     </div>
                         </div>
@@ -188,7 +188,7 @@
                     <div class="modal-dialog">
                         <div class="modal-content">
                         <div class="modal-header">
-                            <h1 class="modal-title fs-5" id="modalOneLabel">DIGITAL INTERNSHIP | PFIZER IRELAND | MARCH 2026 – SEPTEMBER 2026</h1>
+                            <h1 class="modal-title fs-5" id="modalOneLabel">DIGITAL INTERNSHIP | PFIZER IRELAND | MARCH 2026 - SEPTEMBER 2026</h1>
                             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
                         </div>
                         <div class="modal-body">
@@ -259,13 +259,11 @@
     </div>
 
     <div class="px-4 py-5 text-center" id="hobbies">
-        <h1 class="fw-bold fs-2 p-3 text-center">Hobbies</h1>
+        <h1 class="fw-bold fs-2 p-3 text-center">Artwork</h1>
         <div class="container">
             <div class="row p-5">
-                <div class="col-sm-3">
-                    <h3 class="p-3">Artwork</h3>
-                </div>
-                <div class="col-sm-7">
+
+                <div class="col-m-7">
             <div id="artCarousel" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-indicators">
                 <button type="button" data-bs-target="#artCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -275,21 +273,21 @@
             <div class="carousel-inner rounded">
                 <div class="carousel-item active">
                 <img src="./assets/longtailedtitsmall.png" class="d-block w-100" alt="long tailed tit painting">
-                <div class="carousel-caption d-none d-md-block">
+                <div class="carousel-caption d-none d-md-block text-light">
                     <h5>Long-tailed tit</h5>
                     <p>Watercolour and coloured pencil on paper</p>
                 </div>
                 </div>
                 <div class="carousel-item">
                 <img src="./assets/puffin.png" class="d-block w-100" alt="puffin painting">
-                <div class="carousel-caption d-none d-md-block">
+                <div class="carousel-caption d-none d-md-block text-light">
                     <h5>Puffin</h5>
                     <p>Oil on panel</p>
                 </div>
                 </div>
                 <div class="carousel-item">
                 <img src="./assets/heronpaintingsmall.png" class="d-block w-100" alt="grey heron painting">
-                <div class="carousel-caption d-none d-md-block">
+                <div class="carousel-caption d-none d-md-block text-light">
                     <h5>Grey Heron</h5>
                     <p>Oil on paper.</p>
                 </div>
@@ -315,6 +313,11 @@
         <h1 class="fw-bold fs-2 p-3 m-3 text-center">Contact Me</h1>
         <div class="container m-5">
             <div class="row">
+                <div class="alert alert-info d-none" role="alert" id="formAlert">
+                    Message
+                </div>
+            </div>
+            <div class="row">
             <div class="col-3 rounded" id="contactDetails">
                 <h3>Contact Details</h3>
                 <p><strong>Email Address:</strong> X123450@tudublin.ie</p>
@@ -322,17 +325,17 @@
                 <p><strong>Address:</strong> Kildare Street</p>
             </div>
             <div class="col-9">
-                <form>
+                <form name="contactForm" id="contactForm" onsubmit="return validateContactForm()" novalidate>
                     <div class="mb-3">
                         <label for="contactEmail" class="form-label">Your email address</label>
-                        <input type="email" class="form-control" id="contactEmail" aria-describedby="emailHelp">
+                        <input type="email" class="form-control" name="contactEmail" aria-describedby="emailHelp">
                     </div>
                     <div class="mb-3">
                         <label for="messageText" class="form-label">Message</label>
                         <textarea class="form-control" id="messageText" rows="3"></textarea>
-                        <div id="messageText" class="form-text">Replies within 24-48 hours.</div>
+                        <div id="messageText" class="form-text" name="messageText">Replies within 24-48 hours.</div>
                     </div>
-                    <button type="submit" class="btn btn-primary">Submit</button>
+                    <button type="submit" class="btn btn-primary" id="formSubmit">Submit</button>
                 </form>
             </div>
         </div>
